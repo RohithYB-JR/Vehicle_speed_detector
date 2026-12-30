@@ -1,0 +1,84 @@
+{
+    "left": {
+        "top": {
+            "point_1": [
+                1,
+                198
+            ],
+            "point_2": [
+                993,
+                290
+            ],
+            "lane_width_meters": 3.5,
+            "pixel_distance": 996.2569949566226,
+            "pixels_per_meter": 284.6448557018922
+        },
+        "middle": {
+            "point_1": [
+                999,
+                296
+            ],
+            "point_2": [
+                0,
+                280
+            ],
+            "lane_width_meters": 3.5,
+            "pixel_distance": 999.1281199125566,
+            "pixels_per_meter": 285.46517711787334
+        },
+        "bottom": {
+            "point_1": [
+                993,
+                262
+            ],
+            "point_2": [
+                7,
+                281
+            ],
+            "lane_width_meters": 3.5,
+            "pixel_distance": 986.1830458895549,
+            "pixels_per_meter": 281.76658453987284
+        }
+    },
+    "right": {
+        "top": {
+            "point_1": [
+                0,
+                249
+            ],
+            "point_2": [
+                984,
+                249
+            ],
+            "lane_width_meters": 3.5,
+            "pixel_distance": 984.0,
+            "pixels_per_meter": 281.14285714285717
+        },
+        "middle": {
+            "point_1": [
+                3,
+                212
+            ],
+            "point_2": [
+                993,
+                234
+            ],
+            "lane_width_meters": 3.5,
+            "pixel_distance": 990.2444142735671,
+            "pixels_per_meter": 282.92697550673347
+        },
+        "bottom": {
+            "point_1": [
+                0,
+                264
+            ],
+            "point_2": [
+                990,
+                277
+            ],
+            "lane_width_meters": 3.5,
+            "pixel_distance": 990.0853498562636,
+            "pixels_per_meter": 282.88152853036104
+        }
+    }
+}

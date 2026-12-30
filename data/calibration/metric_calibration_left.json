@@ -1,0 +1,66 @@
+{
+    "side": "LEFT",
+    "image_width": 3840,
+    "image_height": 2160,
+    "source_points": [
+        [
+            903.0,
+            720.0
+        ],
+        [
+            1728.0,
+            720.0
+        ],
+        [
+            1614.0,
+            1272.0
+        ],
+        [
+            57.0,
+            1164.0
+        ]
+    ],
+    "destination_points_meters": [
+        [
+            0.0,
+            0.0
+        ],
+        [
+            10.5,
+            0.0
+        ],
+        [
+            10.5,
+            9.0
+        ],
+        [
+            0.0,
+            9.0
+        ]
+    ],
+    "homography_image_to_meters": [
+        [
+            -0.017796483267245606,
+            -0.03390951541461662,
+            40.485075488846746
+        ],
+        [
+            4.11193712824132e-18,
+            -0.04871327967683229,
+            35.07356136731924
+        ],
+        [
+            -0.00017322783868372279,
+            -0.0029152186230688043,
+            1.0
+        ]
+    ],
+    "coordinate_unit": "meters",
+    "assumed_lane_width_meters": 3.5,
+    "lanes_per_carriageway": 3,
+    "carriageway_width_meters": 10.5,
+    "longitudinal_reference_length_meters": 9.0,
+    "longitudinal_reference_description": "standard broken lane lines on highways",
+    "calibration_status": "ASSUMED_REFERENCE",
+    "calibration_confidence": "UNVERIFIED"
+}

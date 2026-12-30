@@ -1,0 +1,28 @@
+{
+    "left": {
+        "point_1": [
+            311,
+            297
+        ],
+        "point_2": [
+            999,
+            291
+        ],
+        "lane_width_meters": 3.5,
+        "pixel_distance": 688.0261622932663,
+        "pixels_per_meter": 196.57890351236182
+    },
+    "right": {
+        "point_1": [
+            4,
+            300
+        ],
+        "point_2": [
+            371,
+            433
+        ],
+        "lane_width_meters": 3.5,
+        "pixel_distance": 390.3562475483132,
+        "pixels_per_meter": 111.53035644237521
+    }
+}

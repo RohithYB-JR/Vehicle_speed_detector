@@ -1,0 +1,52 @@
+=======================================================
+VEHICLE SPEED ESTIMATION - FINAL EVALUATION
+=======================================================
+
+1. DETECTION
+Total tracked detections: 26919
+Detections inside ROI: 13480
+Unique track IDs: 743
+
+Class distribution:
+class_id
+2    25613
+5      855
+7      449
+3        2
+
+Carriageway distribution:
+carriageway
+RIGHT    8363
+LEFT     5117
+
+2. TRACKING
+Total track IDs: 743
+Median duration: 1.68 sec
+Mean duration: 1.52 sec
+Tracks over 2 sec: 280
+Tracks over 4 sec: 9
+Median frames per track: 42.0
+
+3. SPEED ESTIMATION
+Valid speed observations: 776
+Vehicles with speed: 455
+Mean speed: 26.32 km/h
+Median speed: 25.49 km/h
+Minimum speed: 0.05 km/h
+Maximum speed: 53.03 km/h
+Above speed limit: 0
+
+Calibration confidence:
+calibration_confidence
+UNVERIFIED    776
+
+4. VIOLATION DETECTION
+No qualifying overspeed events.
+
+5. LIMITATIONS
+- Calibration assumptions require independent verification.
+- Speed accuracy requires ground-truth comparison.
+- Detection quality requires manually labelled test frames.
+- Results are experimental, not enforcement-grade.
+
+=======================================================

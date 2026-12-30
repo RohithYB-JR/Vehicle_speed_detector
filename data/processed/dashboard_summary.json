@@ -1,0 +1,24 @@
+{
+    "project": "Vehicle Speed Estimation System",
+    "calibration_status": "ASSUMED_REFERENCE",
+    "calibration_confidence": "UNVERIFIED",
+    "speed_unit": "km/h",
+    "total_speed_observations": 776,
+    "unique_vehicles": 455,
+    "vehicles_with_repeated_observations": 258,
+    "vehicles_with_single_observation": 197,
+    "duplicate_records_removed": 0,
+    "mean_observed_speed_kmh": 26.32,
+    "median_observed_speed_kmh": 25.49,
+    "maximum_observed_speed_kmh": 53.03,
+    "carriageway_observations": {
+        "RIGHT": 500,
+        "LEFT": 276
+    },
+    "vehicle_classes": {
+        "2": 747,
+        "7": 15,
+        "5": 14
+    },
+    "warning": "All physical speed estimates are experimental. Calibration has not been independently verified."
+}

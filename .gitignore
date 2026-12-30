@@ -1,0 +1,65 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.log
+*.tmp
+*.bak
+*.swp
+*.old
+~$*
+
+# Project-specific backup and development files
+tree_output.txt
+speed_detector_README.md
+vehicle_speed_source.zip
+vehicle_speed_final_upgrade/
+
+# Model files
+*.pt
+*.pth
+
+# Ignore all raw videos by default
+data/raw/*
+!data/raw/SampleVideo_LowQuality.mp4
+!data/raw/traffic.mp4
+
+# Ignore all processed outputs by default
+data/processed/*
+
+# Keep final results
+!data/processed/continuous_speed_final.csv
+!data/processed/tracking_detections_final.csv
+!data/processed/track_lifecycle_final.csv
+!data/processed/violation_events_final.csv
+!data/processed/vehicle_summary_all.csv
+!data/processed/vehicle_summary_repeated.csv
+!data/processed/dashboard_summary.json
+!data/processed/final_evaluation_report.txt
+
+# Optional demonstration video
+!data/processed/tracked_vehicles_roi.mp4
+
+# Ignore generated calibration images by default
+data/calibration/*.jpg
+data/calibration/*.jpeg
+data/calibration/*.png
+
+# Keep selected calibration images
+!data/calibration/road_reference_frame.jpg
+!data/calibration/verified_road_regions.jpg
